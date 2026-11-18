@@ -35,8 +35,8 @@
 <td align="right" valign="middle" width="28%"><code>2026-10-08</code><br><br><code>16:15</code></td>
 </tr>
 <tr>
-<td width="72%"><a href="https://github.com/mxisc/Hysteria2MX"><strong>Hysteria2MX</strong></a><br><br><a href="https://github.com/mxisc/Hysteria2MX/commit/de9d3c5571c622a884ba062e5aeb50957d10041d">完善节点监控加载布局与下拉框样式</a></td>
-<td align="right" valign="middle" width="28%"><code>2026-11-05</code><br><br><code>14:05</code></td>
+<td width="72%"><a href="https://github.com/mxisc/Hysteria2MX"><strong>Hysteria2MX</strong></a><br><br><a href="https://github.com/mxisc/Hysteria2MX/commit/5079c6bb282360a4ba17576ce828ab70f1a6e59e">修复版本更新误提示并统一确认弹窗</a></td>
+<td align="right" valign="middle" width="28%"><code>2026-11-18</code><br><br><code>19:05</code></td>
 </tr>
 </table>
 
