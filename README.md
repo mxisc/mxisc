@@ -35,8 +35,8 @@
 <td align="right" valign="middle" width="28%"><code>2026-10-08</code><br><br><code>16:15</code></td>
 </tr>
 <tr>
-<td width="72%"><a href="https://github.com/mxisc/Hysteria2MX"><strong>Hysteria2MX</strong></a><br><br><a href="https://github.com/mxisc/Hysteria2MX/commit/42fb02769b68613f220edc8142fc4211d6ed1ca7">修复端口跳跃脚本语法并隔离网络调优单测</a></td>
-<td align="right" valign="middle" width="28%"><code>2026-11-29</code><br><br><code>21:44</code></td>
+<td width="72%"><a href="https://github.com/mxisc/Hysteria2MX"><strong>Hysteria2MX</strong></a><br><br><a href="https://github.com/mxisc/Hysteria2MX/commit/8781e6b0aed29bc1e75747e5dea45bc0e414f4fb">修复运行日志显示终端颜色控制码</a></td>
+<td align="right" valign="middle" width="28%"><code>2026-11-30</code><br><br><code>19:37</code></td>
 </tr>
 </table>
 
