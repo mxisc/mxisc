@@ -35,8 +35,8 @@
 <td align="right" valign="middle" width="28%"><code>2026-10-08</code><br><br><code>16:15</code></td>
 </tr>
 <tr>
-<td width="72%"><a href="https://github.com/mxisc/Hysteria2MX"><strong>Hysteria2MX</strong></a><br><br><a href="https://github.com/mxisc/Hysteria2MX/commit/8781e6b0aed29bc1e75747e5dea45bc0e414f4fb">修复运行日志显示终端颜色控制码</a></td>
-<td align="right" valign="middle" width="28%"><code>2026-11-30</code><br><br><code>19:37</code></td>
+<td width="72%"><a href="https://github.com/mxisc/Hysteria2MX"><strong>Hysteria2MX</strong></a><br><br><a href="https://github.com/mxisc/Hysteria2MX/commit/240d01bc061d9dc033018d9bc499a8295eb97359">修复日志刷新模式圆点与文字垂直对齐</a></td>
+<td align="right" valign="middle" width="28%"><code>2026-11-30</code><br><br><code>20:05</code></td>
 </tr>
 </table>
 
