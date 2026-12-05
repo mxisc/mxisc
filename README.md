@@ -35,8 +35,8 @@
 <td align="right" valign="middle" width="28%"><code>2026-10-08</code><br><br><code>16:15</code></td>
 </tr>
 <tr>
-<td width="72%"><a href="https://github.com/mxisc/Hysteria2MX"><strong>Hysteria2MX</strong></a><br><br><a href="https://github.com/mxisc/Hysteria2MX/commit/0a920b36b671dd4a83018915cdfcf25c1856c7de">发布 v1.0.13</a></td>
-<td align="right" valign="middle" width="28%"><code>2026-12-05</code><br><br><code>05:45</code></td>
+<td width="72%"><a href="https://github.com/mxisc/Hysteria2MX"><strong>Hysteria2MX</strong></a><br><br><a href="https://github.com/mxisc/Hysteria2MX/commit/a898036d682dee2654262b1f93047b6c06cbba97">fix: support Xray 26.x stats numbers, filter API log noise, unify log format, and add Clash node direct rules</a></td>
+<td align="right" valign="middle" width="28%"><code>2026-12-05</code><br><br><code>16:04</code></td>
 </tr>
 </table>
 
