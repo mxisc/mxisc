@@ -35,8 +35,8 @@
 <td align="right" valign="middle" width="28%"><code>2026-10-08</code><br><br><code>16:15</code></td>
 </tr>
 <tr>
-<td width="72%"><a href="https://github.com/mxisc/Hysteria2MX"><strong>Hysteria2MX</strong></a><br><br><a href="https://github.com/mxisc/Hysteria2MX/commit/5256957737c54cb66870a9ae8d071cfa239cbcf1">新增分流规则管理、冲突检测与 Clash 规则集下发</a></td>
-<td align="right" valign="middle" width="28%"><code>2026-12-17</code><br><br><code>19:49</code></td>
+<td width="72%"><a href="https://github.com/mxisc/Hysteria2MX"><strong>Hysteria2MX</strong></a><br><br><a href="https://github.com/mxisc/Hysteria2MX/commit/c78b280a4818953e6257dc51a7c21ea705741b6e">管理后台改为毛玻璃视觉并支持设置后台背景图</a></td>
+<td align="right" valign="middle" width="28%"><code>2026-12-21</code><br><br><code>20:23</code></td>
 </tr>
 </table>
 
