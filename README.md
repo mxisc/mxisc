@@ -35,8 +35,8 @@
 <td align="right" valign="middle" width="28%"><code>2026-10-08</code><br><br><code>16:15</code></td>
 </tr>
 <tr>
-<td width="72%"><a href="https://github.com/mxisc/Hysteria2MX"><strong>Hysteria2MX</strong></a><br><br><a href="https://github.com/mxisc/Hysteria2MX/commit/c78b280a4818953e6257dc51a7c21ea705741b6e">管理后台改为毛玻璃视觉并支持设置后台背景图</a></td>
-<td align="right" valign="middle" width="28%"><code>2026-12-21</code><br><br><code>20:23</code></td>
+<td width="72%"><a href="https://github.com/mxisc/PrismMX"><strong>PrismMX</strong></a><br><br><a href="https://github.com/mxisc/PrismMX/commit/2ef7410dc8713fa9a948ad332eecc318cbb763c1">修正 README 开源协议声明与 LICENSE 一致</a></td>
+<td align="right" valign="middle" width="28%"><code>2026-12-22</code><br><br><code>15:30</code></td>
 </tr>
 </table>
 
