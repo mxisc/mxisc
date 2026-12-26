@@ -35,8 +35,8 @@
 <td align="right" valign="middle" width="28%"><code>2026-10-08</code><br><br><code>16:15</code></td>
 </tr>
 <tr>
-<td width="72%"><a href="https://github.com/mxisc/PrismMX"><strong>PrismMX</strong></a><br><br><a href="https://github.com/mxisc/PrismMX/commit/c02904e48eae645edfc0da934b5d3ec200c5b328">新增用户管理页 SSE 实时速率推送与 Agent 按需快心跳，修复 Xray 流量缓存撞车与上下行方向</a></td>
-<td align="right" valign="middle" width="28%"><code>2026-12-26</code><br><br><code>02:35</code></td>
+<td width="72%"><a href="https://github.com/mxisc/PrismMX"><strong>PrismMX</strong></a><br><br><a href="https://github.com/mxisc/PrismMX/commit/754ed1f5afc0f8831505bd0a6eacd083d7e398d7">修复 SSE 中间件未透传 Flush 与 Unwrap 导致实时速率流超时</a></td>
+<td align="right" valign="middle" width="28%"><code>2026-12-26</code><br><br><code>06:12</code></td>
 </tr>
 </table>
 
